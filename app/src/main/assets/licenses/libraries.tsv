@@ -1,0 +1,21 @@
+# Settings > About > Licenses. key<TAB>name<TAB>license<TAB>url. Keys of libraries = libs.<alias> in app/ and core/
+# build.gradle.kts (checked by LicensesListTest). Kotlin standard library: Apache License 2.0.
+androidx.compose.ui	Jetpack Compose UI	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/compose-ui
+androidx.compose.foundation	Jetpack Compose Foundation	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/compose-foundation
+androidx.compose.material3	Compose Material 3	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/compose-material3
+androidx.compose.material.icons.extended	Compose Material Icons Extended	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/compose-material
+androidx.compose.ui.tooling.preview	Compose UI Tooling Preview	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/compose-ui
+androidx.activity.compose	Activity Compose	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/activity
+androidx.lifecycle.runtime.compose	Lifecycle Runtime Compose	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/lifecycle
+androidx.lifecycle.viewmodel.compose	Lifecycle ViewModel Compose	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/lifecycle
+androidx.navigation.compose	Navigation Compose	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/navigation
+hilt.android	Dagger Hilt	Apache License 2.0	https://github.com/google/dagger
+androidx.hilt.navigation.compose	Hilt Navigation Compose	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/hilt
+androidx.room.runtime	Room	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/room
+androidx.room.ktx	Room Kotlin extensions	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/room
+androidx.datastore.preferences	DataStore Preferences	Apache License 2.0	https://developer.android.com/jetpack/androidx/releases/datastore
+kotlinx.coroutines.android	kotlinx.coroutines (Android)	Apache License 2.0	https://github.com/Kotlin/kotlinx.coroutines
+kotlinx.coroutines.core	kotlinx.coroutines	Apache License 2.0	https://github.com/Kotlin/kotlinx.coroutines
+font.ibm-plex-sans	IBM Plex Sans	SIL Open Font License 1.1	https://github.com/IBM/plex
+data.ieee-oui	IEEE OUI registry (MA-L), Wi-Fi vendor names	Public IEEE registry listing	https://standards-oui.ieee.org/oui/oui.csv
+data.bt-sig-numbers	Bluetooth SIG Assigned Numbers (company IDs, 16-bit UUIDs)	Public Bluetooth SIG listing	https://bitbucket.org/bluetooth-SIG/public
