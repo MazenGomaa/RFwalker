@@ -67,3 +67,7 @@ The same pages are in the [wiki](https://github.com/MazenGomaa/RFwalker/wiki).
 
 The app lists its libraries and their licenses in **⋮ > About > Licenses**. It includes the IBM Plex Sans font (SIL Open
 Font License 1.1), the IEEE OUI registry and Bluetooth SIG assigned numbers.
+
+## License
+
+[MIT](LICENSE). The third-party parts above keep their own licenses.
