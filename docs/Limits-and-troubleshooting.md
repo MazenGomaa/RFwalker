@@ -23,7 +23,7 @@ same place can differ by several dB. Compare places with the same phone.
 | Recording has gaps with the screen off | Turn off Power saving. Open **Settings > Battery & power** in the app. On Samsung, use Never sleeping apps |
 | Values look unreal | Check that **Demo mode** is off |
 | No satellites | Go near a window or outside, and wait a minute |
-| An update will not install | Test builds from before 1.0 used another key. Export your sessions, uninstall, then install 1.0 |
+| An update will not install | Test builds from before 1.0 used another key. Export your sessions, uninstall, then install the latest version |
 
 ## Reporting a problem
 [Open an issue](https://github.com/MazenGomaa/RFwalker/issues) with the phone model, Android version, app version (⋮ > About) and

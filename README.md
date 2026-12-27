@@ -31,9 +31,9 @@ Some values depend on the phone, the Android version and the network. A value th
 
 ## Status
 
-Version 1.0. Developed on a Samsung Galaxy S24 Ultra with two SIMs, with checks on a Galaxy A23 and a Galaxy M32.
+Version 1.0.1. Developed on a Samsung Galaxy S24 Ultra with two SIMs, with checks on a Galaxy A23 and a Galaxy M32.
 
-Not verified yet in 1.0:
+Not verified yet in 1.0.1:
 - recording with the screen off for longer than about 15 minutes
 - battery use during a 1-hour walk
 - one long, full survey session from start to end
