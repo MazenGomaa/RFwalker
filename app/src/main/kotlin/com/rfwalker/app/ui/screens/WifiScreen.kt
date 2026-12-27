@@ -143,7 +143,7 @@ private fun WifiContent(vm: WifiViewModel) {
         state.lastScanElapsedNs?.let { scanNs ->
             val ageS = ((nowNs - (state.lastScanMeasuredNs ?: scanNs)) / 1_000_000_000L).coerceAtLeast(0)
             Text(
-                "Scan list from $ageS s ago · ${Plural.of(state.aps.size, "AP")}",
+                "Scan list from $ageS s ago · ${Plural.of(state.aps.count { it.missingForSec == null }, "AP")}",
                 style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }

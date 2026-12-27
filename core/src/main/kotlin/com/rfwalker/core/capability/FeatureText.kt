@@ -60,7 +60,7 @@ object FeatureText {
         val slots = (a[K.TM_SUPPORTED_MODEMS] as? ProbeValue.Num)?.v ?: return null
         val active = (a[K.TM_ACTIVE_MODEMS] as? ProbeValue.Num)?.v
         val slotText = Plural.of(slots, "slot")
-        return if (active == null) slotText else "$slotText, $active active"
+        return if (active == null) slotText else "$slotText, ${Plural.of(active, "modem")} active"
     }
 
     /** GNSS chip name plus "(year)" when known, for the GNSS heading; null when the model is missing or blank. */

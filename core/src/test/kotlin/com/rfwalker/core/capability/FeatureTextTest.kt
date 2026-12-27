@@ -18,7 +18,7 @@ class FeatureTextTest {
 
     @Test fun dualSimValue() {
         assertEquals(
-            "2 slots, 1 active",
+            "2 slots, 1 modem active",
             FeatureText.value(Feature.DUAL_SIM, mapOf(K.TM_SUPPORTED_MODEMS to ProbeValue.Num(2), K.TM_ACTIVE_MODEMS to ProbeValue.Num(1))),
         )
         assertEquals("2 slots", FeatureText.value(Feature.DUAL_SIM, mapOf(K.TM_SUPPORTED_MODEMS to ProbeValue.Num(2))))
@@ -27,8 +27,13 @@ class FeatureTextTest {
     }
 
     @Test fun singleSlotIsSingular() = assertEquals(
-        "1 slot, 1 active",
+        "1 slot, 1 modem active",
         FeatureText.value(Feature.DUAL_SIM, mapOf(K.TM_SUPPORTED_MODEMS to ProbeValue.Num(1), K.TM_ACTIVE_MODEMS to ProbeValue.Num(1))),
+    )
+
+    @Test fun twoModemsActiveIsPlural() = assertEquals(
+        "2 slots, 2 modems active",
+        FeatureText.value(Feature.DUAL_SIM, mapOf(K.TM_SUPPORTED_MODEMS to ProbeValue.Num(2), K.TM_ACTIVE_MODEMS to ProbeValue.Num(2))),
     )
 
     @Test fun gnssChipWithYear() = assertEquals(
