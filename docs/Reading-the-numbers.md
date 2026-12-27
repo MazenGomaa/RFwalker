@@ -16,6 +16,23 @@ double or half the power, and 10 dB is ten times.
 **Strength is not everything.** RSRQ and SINR tell you how clean the signal is. Strong RSRP with poor SINR usually means
 interference from other cells, and moving closer to a window may not help.
 
+## The SIM card, explained
+![The SIM card with every item labelled, what its four buttons open, and the default quality limits](images/sim-card-explained.png)
+
+The values in the picture are examples. The line under the big number, `B3  EARFCN 1650  1850.0 MHz`, reads:
+- **B3** is the band: a block of frequencies, here 4G band 3.
+- **EARFCN 1650** is the channel number: the exact position inside the band.
+- **1850.0 MHz** is the same channel as a frequency, from the tower to the phone.
+
+| Network | Band looks like | Channel number is called |
+|---|---|---|
+| 5G | n78 | NR-ARFCN |
+| 4G | B3 | EARFCN |
+| 3G | B1 | UARFCN |
+| 2G | GSM 900 | ARFCN |
+
+On 5G NSA the phone may not report the band and channel of the 5G part. **Details** then shows those of the 4G part.
+
 ## Default quality classes
 | Measurement | Excellent | Good | Fair | Poor |
 |---|---|---|---|---|
