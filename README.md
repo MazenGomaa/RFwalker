@@ -1,3 +1,5 @@
+> **Note:** This is a vibe coded project and was built by Claude Code, working iteratively with the project owner across design, implementation, review, testing, and fixes, feel free to add your own tests and verification, open issues or reuse.
+
 # RF Walker
 
 An Android app that measures every radio on the phone that a normal app can read: cellular on both SIMs, Wi-Fi,
